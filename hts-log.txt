@@ -1,0 +1,13 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 09 Jan 2026 22:23:17 at https://brewhub.wpengine.com/landing-page/# +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qiC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://brewhub.wpengine.com/landing-page/# -O1 "C:\Users\HP\Desktop\Banglalig\k" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+22:23:20	Warning: 	Note: due to https://brewhub.wpengine.com remote robots.txt rules, links beginning with these path will be forbidden: / (see in the options to disable this)
+22:23:21	Warning: 	Link https://brewhub.wpengine.com/landing-page/ not scanned (follow robots meta tag)
+
+HTTrack Website Copier/3.49-2 mirror complete in 4 seconds : 2 links scanned, 1 files written (323243 bytes overall), 2 files updated [43410 bytes received at 10852 bytes/sec], 323243 bytes transferred using HTTP compression in 1 files, ratio 13%
+(No errors, 2 warnings, 0 messages)
